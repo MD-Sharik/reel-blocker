@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reel Blocker: Hazel · Count and block reels, Shorts and TikTok</title>
+  <meta name="description" content="Hazel counts every reel you watch and steps in at your daily limit. Instagram Reels free; YouTube Shorts, TikTok, Facebook Reels and Snapchat Spotlight for ₹19, once.">
+  <meta property="og:title" content="Reel Blocker: Hazel">
+  <meta property="og:description" content="Your thumb deserves a day off. Hazel counts your reels and steps in at your limit.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#FF9600">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="./" aria-label="Reel Blocker home"><span class="brand-face" data-hazel-head="happy"></span>Reel Blocker</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-green btn-sm" href="https://play.google.com/store/apps/details?id=app.hazel.reelblocker">Get the app</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Android · Instagram, Shorts, TikTok, Facebook, Snapchat</p>
+        <h1>Your thumb deserves a day off.</h1>
+        <p class="lede">Hazel counts every reel you watch and steps in when you hit your daily limit. Instagram is free. Everything else is ₹19, once.</p>
+        <div class="cta-row">
+          <a class="btn btn-green" href="https://play.google.com/store/apps/details?id=app.hazel.reelblocker">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="play-ic"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>
+            Get it on Google Play
+          </a>
+          <a class="btn btn-ghost" href="#how">See how it works</a>
+        </div>
+        <p class="fine">Android 8 and up. Your reel stats stay on your phone.</p>
+      </div>
+
+      <div class="hero-demo">
+        <div class="phone" role="img" aria-label="Demo: reels scroll past while Hazel's bubble counts them from 17 to 20, then her stop screen appears.">
+          <div class="screen">
+            <div class="reels" id="reels"></div>
+            <div class="bubble" id="bubble">
+              <span class="bubble-face" id="bubbleFace" data-hazel-head="worried"></span>
+              <b id="count">17</b><span class="of">/ 20</span>
+            </div>
+            <div class="block" id="block" aria-hidden="true">
+              <div class="block-hazel" data-hazel="stop"></div>
+              <p class="block-title">Whoa there, scroller!</p>
+              <p class="block-body">That's 20 reels today. Your limit, your rules. I'm just the bouncer.</p>
+              <span class="mini-btn">I'm done, take me home</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="apps" aria-labelledby="apps-h">
+      <h2 id="apps-h" class="visually-hidden">Supported apps</h2>
+      <ul class="app-list" id="appList"></ul>
+    </section>
+
+    <section id="how" class="section">
+      <h2>Three steps, then you scroll less</h2>
+      <ol class="steps">
+        <li class="card">
+          <span class="step-n">1</span>
+          <h3>Switch on Reel Watch</h3>
+          <p>One toggle in Android's Accessibility settings lets Hazel notice when a reel screen is open. That's all it looks for.</p>
+        </li>
+        <li class="card">
+          <span class="step-n">2</span>
+          <h3>Pick your daily limit</h3>
+          <p>10, 20, 50, or zero for cold turkey. Choose a hard block, or just a gentle nudge when you get there.</p>
+        </li>
+        <li class="card">
+          <span class="step-n">3</span>
+          <h3>Watch the bubble</h3>
+          <p>A small Hazel bubble counts each reel live. At your limit she covers the reel and walks you home.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section features">
+      <article class="feature">
+        <div class="shot shot-dark"><img src="assets/overlay.png" alt="The floating counter bubble at 5, 14 and 20 out of 20 reels" loading="lazy"></div>
+        <div>
+          <h3>A counter you can't ignore</h3>
+          <p>The bubble floats over the reel you're watching and ticks up with every swipe. It turns orange as you get close and red at your limit. Drag it anywhere.</p>
+        </div>
+      </article>
+      <article class="feature flip">
+        <div class="shot shot-mid"><img src="assets/block.png" alt="Hazel's block screen: Whoa there, scroller!" loading="lazy"></div>
+        <div>
+          <h3>A bouncer at your limit</h3>
+          <p>Hit your number and Hazel covers the reel. Really need more? Ask for 5 extra, twice a day. She'll remind you what it costs your streak.</p>
+        </div>
+      </article>
+      <article class="feature">
+        <div class="shot"><img src="assets/home.png" alt="Home screen with today's count, streak and weekly chart" loading="lazy"></div>
+        <div>
+          <h3>Streaks worth keeping</h3>
+          <p>Every day under your limit grows your streak. Every reel you skip banks an acorn. The weekly chart shows exactly where your evenings went.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="pricing" class="section">
+      <h2>Free to start. ₹19 for everything.</h2>
+      <div class="plans">
+        <div class="card plan">
+          <p class="plan-name">Free</p>
+          <p class="price">₹0</p>
+          <ul class="ticks">
+            <li>Instagram Reels counter and blocker</li>
+            <li>Live counter bubble</li>
+            <li>Daily limit, streaks and weekly chart</li>
+            <li class="muted">Shows ads</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=app.hazel.reelblocker">Download free</a>
+        </div>
+        <div class="card plan plan-pro">
+          <p class="plan-name">Pro <span class="tag">Lifetime</span></p>
+          <p class="price">₹19 <span>once</span></p>
+          <ul class="ticks">
+            <li>Everything in Free</li>
+            <li>YouTube Shorts, TikTok, Facebook Reels and Snapchat Spotlight</li>
+            <li>No ads, ever</li>
+            <li>Every future feature</li>
+          </ul>
+          <a class="btn btn-green" href="https://play.google.com/store/apps/details?id=app.hazel.reelblocker">Get Pro in the app</a>
+        </div>
+      </div>
+      <p class="fine center">Paid once through Google Play. No subscription, no renewals.</p>
+    </section>
+
+    <section class="section privacy-band">
+      <div class="privacy-hazel" data-hazel="proud" data-label="Hazel celebrating"></div>
+      <div>
+        <h2>Your reel stats stay on your phone</h2>
+        <p>Hazel only checks whether a reel screen is open in the apps you choose. She doesn't read your messages, see who you follow, type or tap for you, and there's no account to make. Your counts never leave the device. The free version shows Google ads; Pro shows none.</p>
+        <a class="link" href="privacy.html">Read the privacy policy</a>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq">
+      <h2>Questions</h2>
+      <details>
+        <summary>Why does it need Accessibility access?</summary>
+        <p>Android only lets an app see what's on screen through the Accessibility service. Hazel uses it to spot reel screens in Instagram, YouTube, TikTok, Facebook and Snapchat, and nothing else. Other apps never send her anything.</p>
+      </details>
+      <details>
+        <summary>Is the ₹19 really one-time?</summary>
+        <p>Yes. It's a single in-app purchase through Google Play. It isn't a subscription, and it stays yours if you reinstall: tap "Restore purchase".</p>
+      </details>
+      <details>
+        <summary>What if I really need one more reel?</summary>
+        <p>On the block screen, "Just 5 more" gives you five extra reels, twice a day. Going over your limit ends that day's streak, so Hazel asks you to confirm first.</p>
+      </details>
+      <details>
+        <summary>Do I have to keep the app open?</summary>
+        <p>No. Once Reel Watch is on, Hazel works in the background. Some phones (Xiaomi, OnePlus, Oppo, Vivo) close background apps aggressively; if counting stops, allow Reel Blocker to run in the background in your battery settings.</p>
+      </details>
+      <details>
+        <summary>The switch is greyed out. What do I do?</summary>
+        <p>On Android 13 and newer, open Settings → Apps → Reel Blocker, tap the ⋮ menu, choose "Allow restricted settings", then switch Reel Watch on again.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="brand"><span class="brand-face" data-hazel-head="happy"></span>Reel Blocker: Hazel</div>
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="mailto:md.sharik5012@gmail.com">Contact</a>
+    </nav>
+    <p class="fine">© 2026 Nouvous. Instagram, YouTube, TikTok, Facebook and Snapchat are trademarks of their owners. Reel Blocker isn't affiliated with them.</p>
+  </footer>
+
+  <script src="hazel.js"></script>
+  <script src="logos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
